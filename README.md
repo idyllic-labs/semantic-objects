@@ -1,6 +1,6 @@
 # Semantic Objects
 
-Semantic Objects is a small language for instructions with objects inside them, such as a chart, a palette or a week.
+Semantic Objects is a small language for instructions with objects inside them, such as a chart, a palette or a week. Write “Map [chart 1 5 9 5 2] to music” and you get a tune, because a chart gives heights and music takes them.
 
 ![A chart, five color keys and a grid of notes on one flat instrument. A dashed line runs from a point on the chart to the note it plays, and the chart changes shape as it is sorted and reversed.](assets/hero.gif)
 
@@ -133,7 +133,7 @@ bun test
 
 ## What we learned
 
-In our prototype, every object had working controls and the sentences did nothing. A description of an object's fields does not say what another object could use, so a person or a model would have to work that out for every sentence. The declarations write it down once. The [write-up](https://idylliclabs.com/projects/semantic-objects#write-up) makes the full argument and includes a dated journal.
+In our prototype, every object had working controls and the sentences did nothing. A description of an object's fields does not say what another object could use, so a person or a model would have to work that out for every sentence. Here each object declares once what it gives and what it takes. The [write-up](https://idylliclabs.com/projects/semantic-objects#write-up) makes the full argument and includes a dated journal.
 
 ## Related work
 
