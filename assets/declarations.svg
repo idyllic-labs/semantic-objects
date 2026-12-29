@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 464" width="800" height="464" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<title>What each kind of object gives and takes</title>
+<rect x="0" y="0" width="800" height="464" rx="16" fill="#0f1012"/>
+<path d="M170 74 C246 74 246 384 322 384" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M478 384 C554 384 554 74 630 74" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M170 124 C246 124 246 384 322 384" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M478 384 C554 384 554 124 630 124" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M170 174 C246 174 246 204 322 204" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M478 204 C554 204 554 174 630 174" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M478 384 C554 384 554 174 630 174" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M170 224 C246 224 246 204 322 204" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M170 224 C246 224 246 384 322 384" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M478 204 C554 204 554 224 630 224" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M478 384 C554 384 554 224 630 224" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M170 274 C246 274 246 204 322 204" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M170 274 C246 274 246 384 322 384" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M478 204 C554 204 554 274 630 274" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M478 384 C554 384 554 274 630 274" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<path d="M170 324 C246 324 246 294 322 294" fill="none" stroke="#ffcf70" stroke-width="2.4"/>
+<path d="M478 294 C554 294 554 324 630 324" fill="none" stroke="#ffcf70" stroke-width="2.4"/>
+<path d="M170 374 C246 374 246 114 322 114" fill="none" stroke="#a8e2f0" stroke-width="2.4"/>
+<path d="M170 374 C246 374 246 204 322 204" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M170 374 C246 374 246 294 322 294" fill="none" stroke="#ffcf70" stroke-width="2.4"/>
+<path d="M478 114 C554 114 554 374 630 374" fill="none" stroke="#a8e2f0" stroke-width="2.4"/>
+<path d="M170 424 C246 424 246 114 322 114" fill="none" stroke="#a8e2f0" stroke-width="2.4"/>
+<path d="M170 424 C246 424 246 204 322 204" fill="none" stroke="#8fb8ff" stroke-width="2.4"/>
+<path d="M170 424 C246 424 246 294 322 294" fill="none" stroke="#ffcf70" stroke-width="2.4"/>
+<path d="M478 114 C554 114 554 424 630 424" fill="none" stroke="#a8e2f0" stroke-width="2.4"/>
+<path d="M478 294 C554 294 554 424 630 424" fill="none" stroke="#ffcf70" stroke-width="2.4"/>
+<path d="M478 384 C554 384 554 424 630 424" fill="none" stroke="#b9a4ff" stroke-width="2.4"/>
+<text x="158" y="81" font-size="20" fill="#f1efe8" text-anchor="end" textLength="84" xml:space="preserve">palette</text>
+<text x="642" y="81" font-size="20" fill="#f1efe8" text-anchor="start" textLength="84" xml:space="preserve">palette</text>
+<text x="158" y="131" font-size="20" fill="#f1efe8" text-anchor="end" textLength="96" xml:space="preserve">gradient</text>
+<text x="642" y="131" font-size="20" fill="#f1efe8" text-anchor="start" textLength="96" xml:space="preserve">gradient</text>
+<text x="158" y="181" font-size="20" fill="#f1efe8" text-anchor="end" textLength="60" xml:space="preserve">chart</text>
+<text x="642" y="181" font-size="20" fill="#f1efe8" text-anchor="start" textLength="60" xml:space="preserve">chart</text>
+<text x="158" y="231" font-size="20" fill="#f1efe8" text-anchor="end" textLength="60" xml:space="preserve">music</text>
+<text x="642" y="231" font-size="20" fill="#f1efe8" text-anchor="start" textLength="60" xml:space="preserve">music</text>
+<text x="158" y="281" font-size="20" fill="#f1efe8" text-anchor="end" textLength="72" xml:space="preserve">motion</text>
+<text x="642" y="281" font-size="20" fill="#f1efe8" text-anchor="start" textLength="72" xml:space="preserve">motion</text>
+<text x="158" y="331" font-size="20" fill="#f1efe8" text-anchor="end" textLength="60" xml:space="preserve">timer</text>
+<text x="642" y="331" font-size="20" fill="#f1efe8" text-anchor="start" textLength="60" xml:space="preserve">timer</text>
+<text x="158" y="381" font-size="20" fill="#f1efe8" text-anchor="end" textLength="108" xml:space="preserve">task list</text>
+<text x="642" y="381" font-size="20" fill="#f1efe8" text-anchor="start" textLength="108" xml:space="preserve">task list</text>
+<text x="158" y="431" font-size="20" fill="#f1efe8" text-anchor="end" textLength="48" xml:space="preserve">week</text>
+<text x="642" y="431" font-size="20" fill="#f1efe8" text-anchor="start" textLength="48" xml:space="preserve">week</text>
+<rect x="322" y="92" width="156" height="44" rx="12" fill="#a8e2f0"/>
+<text x="400" y="121" font-size="20" fill="#0f1012" text-anchor="middle" textLength="48" xml:space="preserve">jobs</text>
+<rect x="322" y="182" width="156" height="44" rx="12" fill="#8fb8ff"/>
+<text x="400" y="211" font-size="20" fill="#0f1012" text-anchor="middle" textLength="84" xml:space="preserve">heights</text>
+<rect x="322" y="272" width="156" height="44" rx="12" fill="#ffcf70"/>
+<text x="400" y="301" font-size="20" fill="#0f1012" text-anchor="middle" textLength="96" xml:space="preserve">a length</text>
+<rect x="322" y="362" width="156" height="44" rx="12" fill="#b9a4ff"/>
+<text x="400" y="391" font-size="20" fill="#0f1012" text-anchor="middle" textLength="72" xml:space="preserve">colors</text>
+<text x="158" y="34" font-size="17" fill="#9aa0aa" text-anchor="end" textLength="51" xml:space="preserve">gives</text>
+<text x="642" y="34" font-size="17" fill="#9aa0aa" text-anchor="start" textLength="51" xml:space="preserve">takes</text>
+</svg>

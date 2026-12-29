@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 957 670" width="957" height="670" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<title>A session in the terminal</title>
+<rect x="0" y="0" width="957" height="670" rx="16" fill="#0f1012"/>
+<text x="30" y="46" font-size="18" fill="#8fb8ff" text-anchor="start" textLength="10.8" xml:space="preserve">›</text>
+<text x="51.6" y="46" font-size="18" fill="#f1efe8" text-anchor="start" textLength="334.8" xml:space="preserve">Map [chart 1 5 9 5 2] to music.</text>
+<text x="30" y="72" font-size="18" fill="#8fb8ff" text-anchor="start" textLength="10.8" xml:space="preserve">ϟ</text>
+<text x="51.6" y="72" font-size="18" fill="#8a8f98" text-anchor="start" textLength="399.6" xml:space="preserve">5 heights from the chart to the music</text>
+<text x="51.6" y="124" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">A4</text>
+<text x="94.8" y="124" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="124" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="124" font-size="18" fill="#b9bdc4" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="192" y="124" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="124" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="150" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">G4</text>
+<text x="94.8" y="150" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="150" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="150" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="150" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="150" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="176" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">E4</text>
+<text x="94.8" y="176" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="176" font-size="18" fill="#b9bdc4" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="159.6" y="176" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="176" font-size="18" fill="#b9bdc4" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="224.4" y="176" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="202" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">D4</text>
+<text x="94.8" y="202" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="202" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="202" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="202" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="202" font-size="18" fill="#b9bdc4" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="51.6" y="228" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">C4</text>
+<text x="94.8" y="228" font-size="18" fill="#b9bdc4" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="127.2" y="228" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="228" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="228" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="228" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="280" font-size="18" fill="#8a8f98" text-anchor="start" textLength="86.4" xml:space="preserve">[music1]</text>
+<text x="30" y="332" font-size="18" fill="#8fb8ff" text-anchor="start" textLength="10.8" xml:space="preserve">›</text>
+<text x="51.6" y="332" font-size="18" fill="#f1efe8" text-anchor="start" textLength="324" xml:space="preserve">Color [music1] with [palette].</text>
+<text x="30" y="358" font-size="18" fill="#8fb8ff" text-anchor="start" textLength="10.8" xml:space="preserve">ϟ</text>
+<text x="51.6" y="358" font-size="18" fill="#8a8f98" text-anchor="start" textLength="410.4" xml:space="preserve">5 colors from the palette to the music</text>
+<text x="51.6" y="410" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">A4</text>
+<text x="94.8" y="410" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="410" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="410" font-size="18" fill="#a8e2f0" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="192" y="410" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="410" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="436" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">G4</text>
+<text x="94.8" y="436" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="436" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="436" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="436" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="436" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="462" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">E4</text>
+<text x="94.8" y="462" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="462" font-size="18" fill="#f7bd57" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="159.6" y="462" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="462" font-size="18" fill="#72aeff" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="224.4" y="462" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="488" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">D4</text>
+<text x="94.8" y="488" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="127.2" y="488" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="488" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="488" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="488" font-size="18" fill="#ae93ff" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="51.6" y="514" font-size="18" fill="#f1efe8" text-anchor="start" textLength="21.6" xml:space="preserve">C4</text>
+<text x="94.8" y="514" font-size="18" fill="#ff6f61" text-anchor="start" textLength="10.8" xml:space="preserve">■</text>
+<text x="127.2" y="514" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="159.6" y="514" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="192" y="514" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="224.4" y="514" font-size="18" fill="#f1efe8" text-anchor="start" textLength="10.8" xml:space="preserve">·</text>
+<text x="51.6" y="566" font-size="18" fill="#8a8f98" text-anchor="start" textLength="86.4" xml:space="preserve">[music2]</text>
+<text x="30" y="618" font-size="18" fill="#8fb8ff" text-anchor="start" textLength="10.8" xml:space="preserve">›</text>
+<text x="51.6" y="618" font-size="18" fill="#f1efe8" text-anchor="start" textLength="259.2" xml:space="preserve">Map [timer 15] to music.</text>
+<text x="30" y="644" font-size="18" fill="#ffaab3" text-anchor="start" textLength="86.4" xml:space="preserve">Stopped.</text>
+<text x="127.2" y="644" font-size="18" fill="#f1efe8" text-anchor="start" textLength="799.2" xml:space="preserve">The timer gives a length. The music takes heights or colors. Nothing fits.</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "name": "semantic-objects",
+  "version": "0.1.0",
+  "description": "Instructions with working objects inside them, connected by what each one gives and takes.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idyllic-labs/semantic-objects.git"
+  },
+  "homepage": "https://idylliclabs.com/projects/semantic-objects",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "play": "bun src/cli.ts",
+    "test": "bun test",
+    "check": "tsc --noEmit",
+    "pictures": "bun scripts/pictures.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.0"
+  },
+  "author": "Idyllic Labs, Inc."
+}
